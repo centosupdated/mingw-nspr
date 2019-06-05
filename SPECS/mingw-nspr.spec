@@ -16,7 +16,7 @@ Patch2:         nspr-pkgconfig.patch
 Patch1000:      nspr-build.patch
 
 BuildArch:      noarch
-ExclusiveArch: %{ix86} x86_64
+ExclusiveArch: %{ix86} x86_64 %{arm}
 
 BuildRequires:  gcc
 BuildRequires:  mingw32-filesystem >= 95
